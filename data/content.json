@@ -1,0 +1,600 @@
+{
+  "rooms": [
+    {
+      "id": "41216",
+      "slug": "standart",
+      "title": "Стандарт",
+      "priceFrom": 2400,
+      "area": "17",
+      "maxGuests": 2,
+      "beds": "Две односпальные кровати",
+      "features": "Вид во двор · Мини-холодильник",
+      "images": [
+        "/media/figma/rooms/standart-interior.webp",
+        "/media/figma/rooms/standart-cover.webp",
+        "/riverside/wp-content/uploads/2024/03/img_9098-hdr.webp",
+        "/riverside/wp-content/uploads/2024/03/img_9101-hdr.webp",
+        "/riverside/wp-content/uploads/2024/03/img_9116.webp",
+        "/riverside/wp-content/uploads/2024/03/img_9121.webp",
+        "/riverside/wp-content/uploads/2024/03/img_9132.webp"
+      ],
+      "description": "По запросу кровати можно сдвинуть. В номере есть письменный стол, мини-холодильник и вентилятор."
+    },
+    {
+      "id": "41218",
+      "slug": "uluchshennyy",
+      "title": "Улучшенный",
+      "priceFrom": 2800,
+      "area": "22",
+      "maxGuests": 2,
+      "beds": "Двуспальная кровать",
+      "features": "Вид во двор · Сейф",
+      "images": [
+        "/media/figma/rooms/uluchshennyy-cover.webp",
+        "/riverside/wp-content/uploads/2024/03/img_8899-hdr.jpg",
+        "/riverside/wp-content/uploads/2024/03/img_8888-hdr.webp",
+        "/riverside/wp-content/uploads/2024/03/img_8910.webp",
+        "/riverside/wp-content/uploads/2024/03/img_8911.webp",
+        "/riverside/wp-content/uploads/2024/03/img_8922-hdr.webp"
+      ],
+      "description": "В номере есть рабочее место, холодильник и вентилятор. В ванной комнате — душевая кабина и фен."
+    },
+    {
+      "id": "110252",
+      "slug": "komfort",
+      "title": "Комфорт",
+      "priceFrom": 2800,
+      "area": "25",
+      "maxGuests": 2,
+      "beds": "Две односпальные кровати",
+      "features": "Кондиционер · Сейф",
+      "images": [
+        "/media/figma/rooms/komfort-cover.webp",
+        "/media/figma/rooms/komfort-interior.webp",
+        "/riverside/wp-content/uploads/2024/03/img_9169-hdr.webp",
+        "/riverside/wp-content/uploads/2024/03/img_9143.webp",
+        "/riverside/wp-content/uploads/2024/03/img_9137-hdr.webp",
+        "/riverside/wp-content/uploads/2024/03/img_9150.jpg",
+        "/riverside/wp-content/uploads/2024/03/img_9162.webp",
+        "/riverside/wp-content/uploads/2024/03/img_9186-hdr.webp",
+        "/riverside/wp-content/uploads/2024/03/img_9198-hdr.webp"
+      ],
+      "description": "Кровати можно сдвинуть по запросу. Есть рабочее место и просторная ванная комната с душем."
+    },
+    {
+      "id": "41219",
+      "slug": "junior-suite",
+      "title": "Полулюкс",
+      "priceFrom": 4200,
+      "area": "33",
+      "maxGuests": 3,
+      "beds": "Две односпальные кровати",
+      "features": "Кресло-кровать · Кондиционер",
+      "images": [
+        "/media/figma/rooms/junior-suite-cover.webp",
+        "/riverside/wp-content/uploads/2024/03/img_8959-hdr.jpg",
+        "/riverside/wp-content/uploads/2024/03/img_8934-hdr.jpg",
+        "/riverside/wp-content/uploads/2024/03/img_8962-hdr.webp",
+        "/riverside/wp-content/uploads/2024/03/img_8971-hdr.webp",
+        "/riverside/wp-content/uploads/2024/03/img_8990-hdr.webp",
+        "/riverside/wp-content/uploads/2024/03/img_8998.webp",
+        "/riverside/wp-content/uploads/2024/03/img_8986.webp",
+        "/riverside/wp-content/uploads/2024/03/img_8977-hdr.webp"
+      ],
+      "description": "В гостиной есть письменный стол и холодильник. По запросу кровати в спальной зоне можно сдвинуть."
+    },
+    {
+      "id": "41220",
+      "slug": "junior-suite-2",
+      "title": "Полулюкс 2",
+      "priceFrom": 4200,
+      "area": "36",
+      "maxGuests": 3,
+      "beds": "Двуспальная кровать",
+      "features": "Раскладной диван · Кондиционер",
+      "images": [
+        "/media/figma/rooms/junior-suite-2-cover.webp",
+        "/media/figma/rooms/junior-suite-2-interior.webp",
+        "/riverside/wp-content/uploads/2024/03/img_9016-hdr.webp",
+        "/riverside/wp-content/uploads/2024/03/img_9076-hdr.webp",
+        "/riverside/wp-content/uploads/2024/03/img_9067-hdr.webp",
+        "/riverside/wp-content/uploads/2024/03/img_9079-hdr.webp",
+        "/riverside/wp-content/uploads/2024/03/img_9052.webp",
+        "/riverside/wp-content/uploads/2024/03/img_9053.webp",
+        "/riverside/wp-content/uploads/2024/03/img_9038-hdr.webp"
+      ],
+      "description": "В спальной зоне и гостиной есть по телевизору. В гостиной также расположены рабочий стол и холодильник."
+    },
+    {
+      "id": "403270",
+      "slug": "junior-suite-3",
+      "title": "Полулюкс 3",
+      "priceFrom": 5500,
+      "area": "43",
+      "maxGuests": 3,
+      "beds": "Двуспальная или две односпальные кровати",
+      "features": "Две комнаты · Диван-кровать",
+      "images": [
+        "/media/figma/rooms/junior-suite-3-cover.webp",
+        "/media/figma/rooms/junior-suite-3-interior.webp",
+        "/riverside/wp-content/uploads/2026/06/1.webp",
+        "/riverside/wp-content/uploads/2026/06/3.webp",
+        "/riverside/wp-content/uploads/2026/06/5-2.webp",
+        "/riverside/wp-content/uploads/2026/06/6-2.webp"
+      ],
+      "description": "Спальня отделена от гостиной. В номере есть кондиционер, два телевизора и мини-холодильник."
+    },
+    {
+      "id": "403272",
+      "slug": "suite-river",
+      "title": "Люкс с видом на реку",
+      "priceFrom": 7500,
+      "area": "58",
+      "maxGuests": 3,
+      "beds": "Двуспальная или две односпальные кровати",
+      "features": "Терраса · Диван-кровать",
+      "images": [
+        "/media/figma/rooms/suite-river-cover.webp",
+        "/media/figma/rooms/suite-river-interior.webp",
+        "/riverside/wp-content/uploads/2026/06/12.webp",
+        "/riverside/wp-content/uploads/2026/06/2-1.webp",
+        "/riverside/wp-content/uploads/2026/06/3-1.webp",
+        "/riverside/wp-content/uploads/2026/06/4-1.webp",
+        "/riverside/wp-content/uploads/2026/06/5-1.webp",
+        "/riverside/wp-content/uploads/2026/06/6-1.webp",
+        "/riverside/wp-content/uploads/2026/06/7.webp",
+        "/riverside/wp-content/uploads/2026/06/8.webp",
+        "/riverside/wp-content/uploads/2026/06/9.webp",
+        "/riverside/wp-content/uploads/2026/06/10.webp",
+        "/riverside/wp-content/uploads/2026/06/11.webp",
+        "/riverside/wp-content/uploads/2026/06/13.webp",
+        "/riverside/wp-content/uploads/2026/06/14.webp",
+        "/riverside/wp-content/uploads/2026/06/16.webp",
+        "/riverside/wp-content/uploads/2026/06/18.webp"
+      ],
+      "description": "Спальная зона и гостиная объединены в одной комнате. Терраса с видом на реку может быть открытой или закрытой."
+    },
+    {
+      "id": "41221",
+      "slug": "family-suite",
+      "title": "Семейный люкс",
+      "priceFrom": 9000,
+      "area": "70",
+      "maxGuests": 6,
+      "beds": "Две двуспальные кровати",
+      "features": "Четыре комнаты · Балкон",
+      "images": [
+        "/media/figma/rooms/family-suite-cover.webp",
+        "/riverside/wp-content/uploads/2024/03/img_8796-hdr-1.jpg",
+        "/riverside/wp-content/uploads/2024/03/img_8749-hdr-1.jpg",
+        "/riverside/wp-content/uploads/2024/03/img_8784-hdr-1.webp",
+        "/riverside/wp-content/uploads/2024/03/img_8800-hdr-1.webp",
+        "/riverside/wp-content/uploads/2024/03/img_8818-hdr-1.webp",
+        "/riverside/wp-content/uploads/2024/03/img_8821-hdr-1.webp",
+        "/riverside/wp-content/uploads/2024/03/img_8831-1.jpg",
+        "/riverside/wp-content/uploads/2024/03/img_8851-hdr-1.jpg",
+        "/riverside/wp-content/uploads/2024/03/img_8866-hdr-—-kopiya-1.webp",
+        "/riverside/wp-content/uploads/2024/03/img_8873-1.jpg",
+        "/riverside/wp-content/uploads/2024/03/img_8878-1.jpg"
+      ],
+      "description": "В каждой из двух гостиных есть раскладной диван. В номере две отдельные спальни, кондиционер и сейф."
+    }
+  ],
+  "pages": {
+    "pravovaya-informacziya": {
+      "title": "Правовая информация",
+      "text": "Правовая информация\nООО Отель «Риверсайд»\nПолитика конфиденциальности\nПолитика в отношении обработки персональных данных\nПравила проживания в отеле\nДоговор оферты\nВыписка из единого реестра объектов классификации в сфере туристической индустрии\nООО «Пицарита»\nПолитика конфиденциальности\nПолитика в отношении обработки персональных данных\nСогласие на обработку персональных данных",
+      "links": [
+        {
+          "url": "https://riverside-relax.ru/wp-content/uploads/2025/07/politika-konfidenczialnosti.pdf"
+        },
+        {
+          "url": "https://riverside-relax.ru/wp-content/uploads/2025/07/politika-konfidenczialnosti.pdf"
+        },
+        {
+          "url": "https://riverside-relax.ru/wp-content/uploads/2025/08/politika-obrabotki-pdn.pdf"
+        },
+        {
+          "url": "https://riverside-relax.ru/wp-content/uploads/2025/08/politika-obrabotki-pdn.pdf"
+        },
+        {
+          "url": "https://riverside-relax.ru/wp-content/uploads/2025/02/polozhenie-o-prozhivanii.pdf"
+        },
+        {
+          "url": "https://riverside-relax.ru/wp-content/uploads/2025/02/polozhenie-o-prozhivanii.pdf"
+        },
+        {
+          "url": "https://riverside-relax.ru/wp-content/uploads/2025/09/dogovor-oferta-otel.pdf"
+        },
+        {
+          "url": "https://riverside-relax.ru/wp-content/uploads/2025/09/dogovor-oferta-otel.pdf"
+        },
+        {
+          "url": "https://riverside-relax.ru/wp-content/uploads/2026/04/vypiska.pdf"
+        },
+        {
+          "url": "https://riverside-relax.ru/wp-content/uploads/2026/04/vypiska.pdf"
+        },
+        {
+          "url": "https://riverside-relax.ru/wp-content/uploads/2026/04/politika_konfidenczialnosti_piczarita.pdf"
+        },
+        {
+          "url": "https://riverside-relax.ru/wp-content/uploads/2026/04/politika_konfidenczialnosti_piczarita.pdf"
+        },
+        {
+          "url": "https://riverside-relax.ru/wp-content/uploads/2026/04/politika-obrabotki-pd-piczarita.pdf"
+        },
+        {
+          "url": "https://riverside-relax.ru/wp-content/uploads/2026/04/politika-obrabotki-pd-piczarita.pdf"
+        },
+        {
+          "url": "https://riverside-relax.ru/wp-content/uploads/2025/09/soglasie-na-sajt-piczarita.pdf"
+        },
+        {
+          "url": "https://riverside-relax.ru/wp-content/uploads/2025/09/soglasie-na-sajt-piczarita.pdf"
+        }
+      ],
+      "headings": [
+        "ООО Отель «Риверсайд»",
+        "Политика конфиденциальности",
+        "Политика в отношении обработки персональных данных",
+        "Правила проживания в отеле",
+        "Договор оферты",
+        "Выписка из единого реестра объектов классификации в сфере туристической индустрии",
+        "ООО «Пицарита»",
+        "Политика конфиденциальности",
+        "Политика в отношении обработки персональных данных",
+        "Согласие на обработку персональных данных"
+      ]
+    },
+    "sposoby-oplaty": {
+      "title": "Способы оплаты",
+      "text": "На демосхеме пляжа можно попробовать тестовую оплату. Сумма служит примером. Деньги не списываются, чек и подтверждение по электронной почте не отправляются.\nЧтобы узнать стоимость посещения на выбранную дату и договориться о брони, позвоните администратору пляжа.",
+      "links": [],
+      "headings": []
+    },
+    "kak-oformit-zakaz": {
+      "title": "Как оформить заказ",
+      "text": "Для настоящей брони шезлонга свяжитесь с администратором пляжа по телефону.\nЧтобы попробовать демосхему, откройте страницу пляжа и выберите доступную летнюю дату. Отметьте шезлонги, проверьте сумму и создайте тестовый резерв на 10 минут. Пока таймер идёт, резерв можно отменить или завершить тестовую оплату.",
+      "links": [],
+      "headings": []
+    },
+    "help": {
+      "title": "Справочная информация",
+      "text": "",
+      "links": [],
+      "headings": []
+    }
+  },
+  "extra": {
+    "novyj-god-2027": {
+      "paragraphs": [
+        "Помните кассеты, яркие наряды, музыку на всю квартиру и ощущение, что впереди обязательно случится что-то хорошее?",
+        "В эту новогоднюю ночь в RiverSide возвращаемся в любимые 90-е — с хитами того времени, атмосферой праздника, яркими образами и весельем до самого утра.",
+        "Вас ждут праздничная программа, танцы, сюрпризы и та самая атмосфера, которую хочется прожить ещё раз."
+      ]
+    },
+    "speczialnoe-predlozhenie": {
+      "paragraphs": [
+        "В банкетном комплексе RiverSide условия, от которых сложно отказаться. Специальное предложение:",
+        "— До 40 человек — 6 000 ₽ на гостя — От 40 человек — 5 000 ₽ на гостя",
+        "И самое приятное — вы не платите аренду за зал. Вообще.",
+        "В указанную сумму уже всё включено: банкетное меню, обслуживание, зал, атмосфера и сервис",
+        "Никаких скрытых доплат — только прозрачные условия и готовое решение для вашего праздника."
+      ]
+    }
+  },
+  "gallery": [
+    {
+      "src": "/media/gallery/hydrangeas.webp",
+      "cat": "grounds",
+      "alt": "Розовые гортензии у фасада"
+    },
+    {
+      "src": "/media/gallery/hotel-garden.webp",
+      "cat": "grounds",
+      "alt": "Фасад отеля и садовая дорожка"
+    },
+    {
+      "src": "/media/gallery/garden-signpost.webp",
+      "cat": "grounds",
+      "alt": "Указатели в саду комплекса"
+    },
+    {
+      "src": "/media/gallery/garden-entry.webp",
+      "cat": "grounds",
+      "alt": "Деревянная дверь с подвесным кашпо"
+    },
+    {
+      "src": "/media/gallery/hotel-balconies.webp",
+      "cat": "grounds",
+      "alt": "Балконы отеля над цветущим садом"
+    },
+    {
+      "src": "/media/gallery/lobby-bar-tables.webp",
+      "cat": "food",
+      "alt": "Столики и кофейная зона лобби-бара"
+    },
+    {
+      "src": "/media/gallery/lobby-bar-glasses.webp",
+      "cat": "food",
+      "alt": "Стаканы на стойке лобби-бара"
+    },
+    {
+      "src": "/media/gallery/lobby-bar-espresso.webp",
+      "cat": "food",
+      "alt": "Кофемашина лобби-бара"
+    },
+    {
+      "src": "/media/gallery/lobby-terrace.webp",
+      "cat": "food",
+      "alt": "Столики под зонтами на террасе у бассейна"
+    },
+    {
+      "src": "/media/gallery/sunlit-loungers.webp",
+      "cat": "beach",
+      "alt": "Шезлонги на солнечной террасе"
+    },
+    {
+      "src": "/media/gallery/poolside-guests.webp",
+      "cat": "beach",
+      "alt": "Гости на шезлонгах у бассейна"
+    },
+    {
+      "src": "/media/gallery/riverside-loungers.webp",
+      "cat": "beach",
+      "alt": "Шезлонги с видом на реку"
+    },
+    {
+      "src": "/media/gallery/river-rowers.webp",
+      "cat": "grounds",
+      "alt": "Гребная команда на реке напротив причала"
+    },
+    {
+      "src": "/media/gallery/riverside-promenade.webp",
+      "cat": "grounds",
+      "alt": "Вид на реку и причал с набережной"
+    },
+    {
+      "src": "/media/gallery/moored-boat.webp",
+      "cat": "grounds",
+      "alt": "Катер у причала"
+    },
+    {
+      "src": "/media/gallery/outdoor-pool-steps.webp",
+      "cat": "beach",
+      "alt": "Лестница в открытый бассейн"
+    },
+    {
+      "src": "/media/gallery/outdoor-pool-panorama.webp",
+      "cat": "beach",
+      "alt": "Общий вид открытого бассейна"
+    },
+    {
+      "src": "/media/gallery/suvorov-buffet-bar.webp",
+      "cat": "food",
+      "alt": "Барная стойка буфета Суворовской бани"
+    },
+    {
+      "src": "/media/gallery/suvorov-buffet-stairs.webp",
+      "cat": "food",
+      "alt": "Лестница и указатель буфета Суворовской бани"
+    },
+    {
+      "src": "/media/gallery/suvorov-buffet-aquarium.webp",
+      "cat": "food",
+      "alt": "Аквариум с раками в буфете Суворовской бани"
+    },
+    {
+      "src": "/media/gallery/suvorov-buffet-booths.webp",
+      "cat": "food",
+      "alt": "Столики с мягкими диванами в буфете"
+    },
+    {
+      "src": "/media/gallery/suvorov-bath-robe.webp",
+      "cat": "baths",
+      "alt": "Халат и банная шапка Суворовской бани"
+    },
+    {
+      "src": "/media/gallery/garden-arch.webp",
+      "cat": "grounds",
+      "alt": "Зелёная арка у банкетного комплекса"
+    },
+    {
+      "src": "/media/gallery/wedding-riverside-arch.webp",
+      "cat": "events",
+      "alt": "Свадебная арка с белыми цветами на берегу реки"
+    },
+    {
+      "src": "/media/gallery/summer-veranda.webp",
+      "cat": "beach",
+      "alt": "Крытая летняя веранда с плетёной мебелью"
+    },
+    {
+      "src": "/media/gallery/summer-veranda-seating.webp",
+      "cat": "beach",
+      "alt": "Плетёные кресла вокруг стола на летней веранде"
+    },
+    {
+      "src": "/media/gallery/banquet-plates.webp",
+      "cat": "events",
+      "alt": "Закуски и белые розы на банкетном столе"
+    },
+    {
+      "src": "/media/gallery/banquet-fruit.webp",
+      "cat": "events",
+      "alt": "Фрукты и соки на праздничном столе"
+    },
+    {
+      "src": "/media/gallery/banquet-hall-decor.webp",
+      "cat": "events",
+      "alt": "Сервированные столы в светлом банкетном зале"
+    },
+    {
+      "src": "/riverside/wp-content/uploads/2021/07/dsc_2116-scaled.jpg",
+      "cat": "hotel"
+    },
+    {
+      "src": "/riverside/wp-content/uploads/2021/07/dsc_218-scaled.jpg",
+      "cat": "hotel"
+    },
+    {
+      "src": "/riverside/wp-content/uploads/2021/07/dsc_2110-scaled.jpg",
+      "cat": "hotel"
+    },
+    {
+      "src": "/riverside/wp-content/uploads/2021/07/dsc_110-scaled.jpg",
+      "cat": "hotel"
+    },
+    {
+      "src": "/riverside/wp-content/uploads/2021/07/img_6054-scaled.jpg",
+      "cat": "hotel"
+    },
+    {
+      "src": "/riverside/wp-content/uploads/2021/07/dsc_098-scaled.jpg",
+      "cat": "hotel"
+    },
+    {
+      "src": "/riverside/wp-content/uploads/2024/03/img_8934-hdr.jpg",
+      "cat": "hotel"
+    },
+    {
+      "src": "/riverside/wp-content/uploads/2024/03/img_8749-hdr-1.jpg",
+      "cat": "hotel"
+    },
+    {
+      "src": "/riverside/wp-content/uploads/2024/03/img_8974-hdr.jpg",
+      "cat": "hotel"
+    },
+    {
+      "src": "/riverside/wp-content/uploads/2024/03/img_8796-hdr-1.jpg",
+      "cat": "hotel"
+    },
+    {
+      "src": "/riverside/wp-content/uploads/2024/03/img_8899-hdr.jpg",
+      "cat": "hotel"
+    },
+    {
+      "src": "/riverside/wp-content/uploads/2024/03/img_9150.jpg",
+      "cat": "hotel"
+    },
+    {
+      "src": "/riverside/wp-content/uploads/2024/03/img_8866-hdr-—-kopiya.jpg",
+      "cat": "hotel"
+    },
+    {
+      "src": "/riverside/wp-content/uploads/2024/03/img_8995.jpg",
+      "cat": "hotel"
+    },
+    {
+      "src": "/riverside/wp-content/uploads/2024/03/img_8873.jpg",
+      "cat": "hotel"
+    },
+    {
+      "src": "/riverside/wp-content/uploads/2024/03/img_8959-hdr.jpg",
+      "cat": "hotel"
+    },
+    {
+      "src": "/riverside/wp-content/uploads/2024/03/img_8851-hdr-1.jpg",
+      "cat": "hotel"
+    },
+    {
+      "src": "/riverside/wp-content/uploads/2024/03/img_8831-1.jpg",
+      "cat": "hotel"
+    },
+    {
+      "src": "/riverside/wp-content/uploads/2024/03/img_8878-1.jpg",
+      "cat": "hotel"
+    },
+    {
+      "src": "/riverside/wp-content/uploads/2024/03/img_8873-1.jpg",
+      "cat": "hotel"
+    },
+    {
+      "src": "/riverside/wp-content/uploads/2021/07/6a9eed5e-c0ff-4842-8aa8-c47e0d7939a8-da4f041d-72c6-4302-8434-c976c9cb551a-scaled.jpg",
+      "cat": "hotel"
+    },
+    {
+      "src": "/riverside/wp-content/uploads/2021/10/204156419.jpg",
+      "cat": "hotel"
+    },
+    {
+      "src": "/riverside/wp-content/uploads/2021/10/img_7284-scaled.jpg",
+      "cat": "hotel"
+    },
+    {
+      "src": "/riverside/wp-content/uploads/2021/10/84745835.jpg",
+      "cat": "hotel"
+    },
+    {
+      "src": "/riverside/wp-content/uploads/2021/11/img_9261-scaled.jpg",
+      "cat": "hotel"
+    },
+    {
+      "src": "/riverside/wp-content/uploads/2021/11/img_9260-scaled.jpg",
+      "cat": "hotel"
+    },
+    {
+      "src": "/riverside/wp-content/uploads/2022/10/4b1a6722-scaled.jpg",
+      "cat": "events"
+    },
+    {
+      "src": "/riverside/wp-content/uploads/2021/09/whatsapp-image-2021-04-23-at-21.38.36-1.jpeg",
+      "cat": "events"
+    },
+    {
+      "src": "/riverside/wp-content/uploads/2021/10/052-scaled.jpg",
+      "cat": "events"
+    },
+    {
+      "src": "/riverside/wp-content/uploads/2022/09/2.jpg",
+      "cat": "events"
+    },
+    {
+      "src": "/riverside/wp-content/uploads/2022/09/10.jpeg",
+      "cat": "events"
+    },
+    {
+      "src": "/riverside/wp-content/uploads/2021/07/d34a8917-1.webp",
+      "cat": "beach"
+    },
+    {
+      "src": "/riverside/wp-content/uploads/2023/06/46efae21-5d56-49b2-98f6-83aa20bd32af-scaled.webp",
+      "cat": "beach"
+    },
+    {
+      "src": "/riverside/wp-content/uploads/2023/06/dji_0053-scaled.webp",
+      "cat": "beach"
+    },
+    {
+      "src": "/riverside/wp-content/uploads/2021/07/d34a8919.jpg",
+      "cat": "beach"
+    },
+    {
+      "src": "/riverside/wp-content/uploads/2021/09/dsc04160-scaled.webp",
+      "cat": "beach"
+    },
+    {
+      "src": "/riverside/wp-content/uploads/2021/09/dsc04279-scaled.webp",
+      "cat": "beach"
+    },
+    {
+      "src": "/riverside/wp-content/uploads/2023/06/18c78974-a722-4efb-bf36-14b0d8d2fd4a-scaled.jpg",
+      "cat": "beach"
+    },
+    {
+      "src": "/riverside/wp-content/uploads/2023/06/dsc0340-scaled.webp",
+      "cat": "beach"
+    },
+    {
+      "src": "/media/spa/suvorov-bath.webp",
+      "cat": "baths",
+      "alt": "Парная Суворовской бани"
+    },
+    {
+      "src": "/media/spa/private-bath-lounge.webp",
+      "cat": "baths",
+      "alt": "Зона отдыха в номерной бане"
+    }
+  ]
+}

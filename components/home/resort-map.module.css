@@ -1,0 +1,41 @@
+.page { padding-block: clamp(2rem, 4vw, 4rem); }
+.page h1, .directory h2 { font: 650 clamp(2rem, 4vw, 3.75rem)/1.1 var(--font-display); margin: 0; letter-spacing: -.035em; }
+.page p { color: var(--muted); line-height: 1.6; margin: .85rem 0 1.25rem; max-width: 68ch; }
+.directory { margin-top: clamp(2rem, 4vw, 4rem); }
+.directory h2 { font-size: clamp(1.7rem, 3vw, 2.5rem); margin-bottom: 1.25rem; }
+.directory details { border-top: 1px solid var(--line); }
+.directory details[open] { padding-block-end: 1.5rem; }
+.directory summary { display: flex; align-items: center; justify-content: space-between; gap: .75rem; cursor: pointer; list-style: none; padding-block: .9rem; font-size: 1.125rem; font-weight: 650; }
+.directory summary::-webkit-details-marker { display: none; }
+.directory summary::after { content: '+'; color: var(--accent-dark); font-size: 1.35rem; }
+.directory details[open] summary::after { content: '−'; }
+.directory details p { margin-block-start: 0; }
+.directory .illustrations { font-size: .9rem; font-weight: 650; }
+
+@media (min-width: 60rem) {
+  .page:has(> header + .section) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) clamp(54%, calc((100svh - var(--header-height) - 17.5rem) * 1.6), 74%);
+    column-gap: clamp(1.5rem, 3vw, 3rem);
+    padding-block-start: 1.25rem;
+  }
+  .page > * { grid-column: 1 / -1; min-width: 0; }
+  .page > header:has(+ .section) { grid-column: 1; align-self: center; }
+  .page > header + .section { grid-column: 2; }
+  .page > header h1 { font-size: clamp(2rem, 3.5vw, 3.25rem); }
+}
+
+.slot { position: relative; height: var(--map-height, auto); }
+.slot:not([style]) { padding-bottom: calc(62.5% + 6.875rem); }
+.slot:not([style]) .frame { position: absolute; inset: 0; }
+.frame { display: block; width: 100%; height: 100%; border: 0; }
+.section[data-map-expanded] { position: relative; z-index: 1000; }
+.frame[data-expanded] {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  height: 100dvh;
+  z-index: 1;
+  background: var(--surface);
+}

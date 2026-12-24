@@ -1,0 +1,196 @@
+.section { padding-block: clamp(2rem, 3.55vw, 3.65rem); }
+.section + .section { padding-block-start: clamp(1.5rem, 2.5vw, 2.5rem); }
+.section h2 { margin: 0 0 1.4rem; font: 600 clamp(2rem, 4vw, 3.75rem)/1.05 var(--font-display); }
+.sectionHeader { max-width: 48rem; margin-bottom: 1.7rem; }
+.sectionHeader h2 { margin: 0; }
+.sectionHeader h2 + p { margin: .75rem 0 0; text-wrap: balance; }
+.hotelOverview { display: grid; align-items: start; gap: .75rem clamp(1.5rem, 5vw, 5rem); }
+.hotelOverview h2, .hotelOverview p { margin: 0; }
+.hotelOverview p { max-inline-size: 58ch; color: var(--muted); font-size: clamp(1rem, 1.4vw, 1.2rem); }
+.hotelAdvantages {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .75rem 1rem;
+  padding: 1.1rem 0 0;
+  margin: clamp(1.25rem, 2.5vw, 2.2rem) 0 0;
+  border-block-start: 1px solid var(--line);
+  list-style: none;
+}
+.hotelAdvantages li {
+  display: grid;
+  align-content: start;
+  gap: .2rem;
+  padding: .8rem clamp(.8rem, 1.3vw, 1.15rem);
+  border-radius: var(--card-radius);
+  background: var(--card-surface);
+}
+.hotelAdvantages strong { color: var(--accent-dark); font-size: clamp(1.1rem, 1.75vw, 1.5rem); }
+.hotelAdvantages span { color: var(--muted); font-size: .9rem; }
+@media (min-width: 48rem) {
+  .hotelOverview { grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); }
+  .hotelAdvantages { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+.wellnessGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(.85rem, 2.1vw, 1.65rem);
+}
+.wellnessCopy h3 {
+  margin: 0 0 .65rem;
+  font: 600 clamp(1.6rem, 2.5vw, 2.4rem)/1.1 var(--font-display);
+}
+.wellnessCopy li::marker { color: var(--accent-dark); }
+.wellnessCard {
+  display: block;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--card-radius);
+  background: var(--card-surface);
+}
+.wellnessCard:is(:hover, :focus-visible) { border-color: var(--accent-dark); }
+.wellnessCard:is(:hover, :focus-visible) h3 { text-decoration: underline; text-underline-offset: .15em; }
+.wellnessPhoto { position: relative; aspect-ratio: 2 / 1; background: var(--paper); }
+.wellnessPhoto img { object-fit: cover; }
+.wellnessCopy { padding: clamp(1rem, 2.25vw, 1.9rem); overflow-wrap: anywhere; }
+.wellnessCopy p, .wellnessCopy ul { margin: 0; color: var(--muted); }
+.wellnessCopy p { text-wrap: pretty; }
+.wellnessCopy p + p { margin-block-start: .65rem; }
+.wellnessCopy ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .15rem 1.7rem;
+  margin-block: .55rem .65rem;
+  padding-inline-start: 1.2rem;
+}
+
+@media (min-width: 40rem) {
+  .wellnessGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: repeat(2, 1fr);
+    grid-auto-flow: column;
+  }
+}
+
+@media (min-width: 58rem) {
+  .wellnessCard { display: grid; grid-template-columns: minmax(0, 38%) minmax(0, 1fr); }
+  .wellnessPhoto { aspect-ratio: auto; }
+}
+
+.roomFacts {
+  display: grid;
+  justify-items: start;
+  gap: .35rem;
+  font-size: .875rem;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+.roomFacts > span { padding: .2rem .55rem; border-radius: var(--tag-radius); color: var(--accent-dark); background: var(--paper); }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: .85rem 1.15rem; margin-top: 1rem; }
+.textLink { color: var(--accent-dark); font-weight: 650; text-decoration: underline; text-underline-offset: .2em; }
+
+.split { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: clamp(1.5rem, 4vw, 4rem); }
+.split h2 { font-family: var(--font-body); }
+.lead { font-size: clamp(1.1rem, 1.8vw, 1.45rem); }
+.lead { margin: 0; }
+.terms { margin-block: .85rem 0; color: var(--muted); }
+.specs { margin: 1.25rem 0; }
+.specs > div { display: grid; grid-template-columns: minmax(6.75rem, 35%) minmax(0, 1fr); align-items: center; gap: .65rem; border-bottom: 1px solid var(--line); padding: .75rem 0; }
+.specs dt { font-weight: 650; }
+.specs dd { margin: 0; text-wrap: balance; overflow-wrap: anywhere; }
+
+.stayGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(1.5rem, 3.6vw, 3.25rem);
+}
+
+.stayList { margin: 0; border-block-start: 1px solid var(--line); }
+.stayList > div {
+  display: grid;
+  gap: .25rem 1.25rem;
+  padding-block: clamp(.85rem, 2vw, 1.2rem);
+  border-block-end: 1px solid var(--line);
+}
+.stayList dt { font-weight: 700; text-wrap: balance; }
+.stayList dd { margin: 0; color: var(--muted); text-wrap: balance; }
+
+.stayBenefits {
+  padding: clamp(1rem, 2vw, 1.65rem);
+  border-inline-start: 1px solid var(--line);
+  border-radius: var(--card-radius);
+  background: var(--card-surface);
+}
+.stayBenefits h3 { margin: 0; font: 650 1.125rem/1.3 var(--font-body); }
+.stayBenefits ul { margin-block: 1rem 1.25rem; padding-inline-start: 1.25rem; }
+.stayBenefits li { text-wrap: balance; }
+.stayBenefits li::marker { color: var(--accent-dark); }
+.stayBenefits li + li { margin-block-start: .8rem; }
+.stayBenefits p { margin: .35rem 0 0; color: var(--muted); text-wrap: balance; }
+.stayNote { padding-block-start: 1rem; border-block-start: 1px solid var(--line); }
+
+.diningMosaic {
+  display: grid;
+  gap: clamp(.85rem, 2.1vw, 1.65rem);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.diningMosaic > li {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--card-radius);
+  background: var(--card-surface);
+}
+
+.diningPhotos {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 3px;
+  block-size: clamp(11.25rem, 26vw, 19rem);
+  background: var(--paper);
+}
+
+.diningPhotoPair { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); }
+.diningMosaic > [id='meals'] .diningPhotos {
+  block-size: clamp(9.5rem, 21vw, 13.5rem);
+}
+
+.diningPhoto { position: relative; }
+.diningPhoto img { object-fit: cover; }
+.diningCopy { display: flex; flex: 1; flex-direction: column; padding: clamp(1.1rem, 2.5vw, 2.15rem); }
+.diningCopy h3 { margin: 0 0 .6rem; font: 600 clamp(1.7rem, 2.65vw, 2.55rem)/1.1 var(--font-display); }
+.diningCopy h4 { margin: 1rem 0 0; font-size: 1rem; }
+.diningCopy p { max-inline-size: 62ch; margin: 0; color: var(--muted); }
+.diningDetails { margin: .5rem 0 0; padding-inline-start: 1.15rem; color: var(--muted); text-wrap: balance; }
+.diningDetails > li + li { margin-block-start: .2rem; }
+.diningDetails > li::marker { color: var(--accent-dark); }
+.diningPhone { display: inline-flex; align-self: flex-start; align-items: center; gap: .45rem; margin-block-start: .8rem; }
+.diningActions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .6rem;
+  margin-block-start: auto;
+  padding-block-start: 1rem;
+}
+
+@media (min-width: 40rem) {
+  .diningMosaic { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .diningMosaic > [id='meals'] { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
+  .diningMosaic > [id='meals'] .diningPhotos { block-size: auto; min-block-size: 11.25rem; }
+}
+
+@media (min-width: 64rem) {
+  .stayList > div { grid-template-columns: minmax(0, 37%) minmax(0, 1fr); }
+}
+
+@media (max-width: 51.99rem) {
+  .split, .stayGrid { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 25rem) {
+  .specs > div { grid-template-columns: 1fr; gap: .25rem; }
+}

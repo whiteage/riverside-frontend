@@ -1,0 +1,10 @@
+* text=auto
+*.pdf binary
+*.mp4 binary
+*.webm binary
+*.woff2 binary
+*.webp binary
+*.avif binary
+*.png binary
+*.jpg binary
+*.jpeg binary

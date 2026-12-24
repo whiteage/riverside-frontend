@@ -1,0 +1,378 @@
+.section {
+  display: grid;
+  gap: clamp(1.5rem, 4.5vw, 4rem);
+  align-items: start;
+  padding-block: clamp(2rem, 4vw, 4rem);
+}
+
+.section h2 {
+  margin-block-start: 0;
+}
+
+.section .form p { text-wrap: balance; }
+
+.phone {
+  display: inline-block;
+  margin-block-start: .75rem;
+  color: var(--accent-dark);
+  font-size: clamp(1.35rem, 3vw, 2rem);
+}
+
+.form {
+  container-type: inline-size;
+  min-inline-size: 0;
+  padding: clamp(1.25rem, 3vw, 2rem);
+  background: var(--card-surface);
+  border: 1px solid var(--line);
+  border-radius: var(--card-radius);
+}
+
+.form fieldset {
+  display: grid;
+  gap: 1rem;
+  min-inline-size: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.form button,
+.actions > a {
+  justify-self: start;
+}
+
+.form button:disabled {
+  cursor: not-allowed;
+  opacity: .7;
+}
+
+.fields {
+  display: grid;
+  gap: 1rem;
+}
+
+.fields label {
+  display: grid;
+  gap: .35rem;
+  min-inline-size: 0;
+  text-wrap: balance;
+}
+
+.fields input,
+.fields select,
+.fields textarea {
+  inline-size: 100%;
+  min-inline-size: 0;
+  min-block-size: 2.75rem;
+  padding: .5rem .65rem;
+  border: 1px solid var(--field-line);
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+}
+
+.fullWidthField { grid-column: 1 / -1; }
+.fields textarea { resize: vertical; }
+
+.consent {
+  display: flex;
+  align-items: flex-start;
+  gap: .55rem;
+  font-size: .875rem;
+}
+
+.consent span { text-wrap: balance; }
+
+.consent input {
+  flex: 0 0 auto;
+  inline-size: 1.125rem;
+  block-size: 1.125rem;
+  margin: .14rem 0 0;
+  accent-color: var(--accent);
+}
+
+.consent a {
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.honeypot {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.status {
+  margin: 0;
+}
+
+.status:not(:empty) {
+  margin-block-start: 1rem;
+}
+
+.actions { display: grid; gap: 1rem; min-inline-size: 0; }
+
+.section.quoteSection {
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(1.25rem, 2.5vw, 2.25rem);
+}
+
+.quoteSection:focus-visible { outline: none; }
+.quoteSection:focus-visible h2 { text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: .15em; }
+
+.quoteSection > div {
+  display: grid;
+  align-items: center;
+  gap: .55rem 1.5rem;
+}
+
+.quoteSection h2 {
+  margin: 0;
+  font: 650 clamp(1.85rem, 4vw, 3rem)/1.1 var(--font-display);
+  letter-spacing: -.035em;
+}
+
+.quoteSection > div p { margin: 0; color: var(--muted); }
+
+.quoteSection .phone {
+  display: inline-flex;
+  align-items: center;
+  justify-self: start;
+  gap: .55rem;
+  margin: 0;
+  font-size: 1.125rem;
+  font-weight: 650;
+  flex-wrap: wrap;
+  max-width: 100%;
+}
+.quoteSection .phone span { white-space: nowrap; }
+
+.quoteSection .phone:hover { text-decoration: underline; text-underline-offset: .22em; }
+
+@media (min-width: 52rem) {
+  .quoteSection .phone { grid-column: 2; grid-row: 1 / 3; justify-self: end; }
+}
+
+.quoteSection .form {
+  --inset: clamp(1rem, 2.65vw, 2.5rem);
+  border: none;
+  padding: 0;
+  background: transparent;
+}
+
+.quoteSection .form > fieldset {
+  grid-template-columns: minmax(0, 1fr);
+  row-gap: clamp(1rem, 2vw, 1.5rem);
+  border: 1px solid var(--line);
+  border-radius: var(--card-radius);
+  background: color-mix(in srgb, var(--paper) 60%, white);
+}
+
+.eventDetails,
+.quoteSection .form > fieldset > .fields,
+.quoteSection .actions { margin-inline: var(--inset); }
+
+.eventDetails {
+  container: event-fields / inline-size;
+  padding-block-start: var(--inset);
+  border-bottom: 1px solid var(--line);
+}
+
+.groupTitle {
+  display: flex;
+  align-items: center;
+  gap: .55rem;
+  grid-column: 1 / -1;
+  margin: 0;
+  font-size: clamp(1.1rem, 1.65vw, 1.35rem);
+  letter-spacing: -.025em;
+  line-height: 1.25;
+}
+
+.groupTitle svg { color: var(--button-fill); flex: none; }
+.quoteSection .fields { gap: .85rem 1rem; }
+.quoteSection .fields label { align-content: end; color: var(--muted); font-size: .9rem; font-weight: 600; }
+
+.quoteSection .fields :is(input, select) {
+  padding: .6rem .8rem;
+  border: 1px solid #b9d4df;
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.4;
+  min-block-size: 2.95rem;
+  cursor: pointer;
+}
+
+.quoteSection .fields select { padding-inline-end: .25rem; }
+.quoteSection .fields input:not([type=date]) { cursor: text; }
+.quoteSection .fields :is(input, select):hover { border-color: var(--button-fill); }
+.quoteSection .fields :is(input, select):focus {
+  outline: 2px solid var(--button-fill);
+  outline-offset: -1px;
+  box-shadow: 0 0 0 4px rgb(7 166 205 / .1);
+}
+
+.wishes { margin-block-start: .45rem; }
+.wishes summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .8rem;
+  min-block-size: 3.15rem;
+  list-style: none;
+  color: var(--accent-dark);
+  font-weight: 650;
+  font-size: .95rem;
+  cursor: pointer;
+}
+.wishes summary::-webkit-details-marker { display: none; }
+.wishes summary::after {
+  content: '';
+  flex: none;
+  inline-size: .55rem;
+  block-size: .55rem;
+  margin-inline-end: .4rem;
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  transform: translateY(-.1rem) rotate(45deg);
+}
+.wishes[open] summary::after { transform: translateY(.1rem) rotate(225deg); }
+
+.form fieldset.quoteExtras {
+  padding-block: .2rem 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+  gap: .45rem .8rem;
+}
+@container event-fields (width < 27rem) {
+  .form fieldset.quoteExtras { row-gap: 0; }
+  .quoteExtras .consent { padding-block: .6rem; }
+}
+
+.quoteSection .actions { gap: .65rem; padding-block-end: var(--inset); }
+.quoteSection .consent { align-items: start; gap: .65rem; line-height: 1.45; cursor: pointer; }
+.quoteSection .consent span { text-wrap: pretty; }
+.quoteSection .consent input { margin-top: .08rem; cursor: pointer; accent-color: var(--button-fill); }
+.quoteSection .consent a { color: var(--accent-dark); }
+.quoteSection .actions button { justify-self: stretch; margin-block-start: .5rem; gap: .7rem; min-block-size: 3rem; }
+.quoteSection .actions svg { flex: none; }
+
+.quoteSummary {
+  --focus: var(--button-accent);
+  --secondary: #bfd9e0;
+  --divider: rgb(255 255 255 / .2);
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 1.15rem;
+  min-inline-size: 0;
+  padding: var(--inset);
+  background: var(--ink);
+  color: var(--surface);
+  line-height: 1.45;
+}
+
+.quoteSummary h3 {
+  margin: 0;
+  font: 650 clamp(1.2rem, 2vw, 1.75rem)/1.25 var(--font-display);
+  letter-spacing: -.025em;
+}
+.quoteSummary svg { flex: none; }
+.quoteSummary dl {
+  flex: 1 0 auto;
+  display: grid;
+  align-content: space-evenly;
+  gap: .8rem;
+  width: 100%;
+  margin: 0;
+  padding-block-start: 1.25rem;
+  border-block-start: 1px solid var(--divider);
+}
+.quoteSummary dl > div { display: flex; justify-content: space-between; align-items: baseline; gap: .4rem 1rem; }
+.quoteSummary dt { color: var(--secondary); font-size: .9rem; }
+.quoteSummary dd { margin: 0; font-weight: 650; text-align: end; overflow-wrap: anywhere; }
+.quoteSummary a { display: inline-flex; gap: .45rem; align-items: center; }
+.quoteSummary dd a { color: #8ae6f8; }
+.quoteSummary dd a:hover { text-decoration: underline; text-underline-offset: .2em; }
+.quoteSummary ul { display: grid; gap: .35rem; padding: 0; margin: 0; list-style: none; font-size: .9rem; }
+.quoteSummary li { display: flex; gap: .65rem; align-items: baseline; }
+.quoteSummary li::before {
+  content: '';
+  flex: none;
+  width: .75rem;
+  height: .4rem;
+  border: solid var(--button-accent);
+  border-width: 0 0 2px 2px;
+  transform: translateY(-.15rem) rotate(-45deg);
+}
+
+.quoteSummary .estimate {
+  width: 100%;
+  padding-block-start: 1.25rem;
+  border-block-start: 1px solid var(--divider);
+  color: var(--secondary);
+  font-size: .95rem;
+}
+.estimate strong {
+  display: block;
+  margin-block: .45rem .6rem;
+  font: 650 clamp(1.65rem, 3.15vw, 2.9rem)/1.1 var(--font-display);
+  color: var(--button-accent-hover);
+  letter-spacing: -.035em;
+}
+.quoteSection .form .quoteSummary p { margin: 0; color: var(--secondary); font-size: .875rem; text-wrap: pretty; }
+.quoteSummary .edit {
+  align-self: stretch;
+  min-block-size: 2.85rem;
+  justify-content: center;
+  padding: .55rem .85rem;
+  border-radius: var(--control-radius);
+  border: 1px solid rgb(255 255 255 / .48);
+  font-size: .94rem;
+  font-weight: 650;
+  text-align: center;
+}
+.quoteSummary .edit:is(:hover, :focus-visible) { background: rgb(255 255 255 / .1); border-color: currentColor; }
+
+@container (min-width: 48rem) {
+  .quoteSection .form > fieldset {
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+    grid-template-areas: "details summary" "contacts summary" "actions summary";
+    column-gap: 0;
+  }
+  .eventDetails { grid-area: details; }
+  .quoteSection .form > fieldset > .fields { grid-area: contacts; }
+  .quoteSection .actions { grid-area: actions; }
+  .quoteSummary { grid-area: summary; border-radius: 0 var(--card-radius) var(--card-radius) 0; gap: 1.5rem; }
+}
+
+@container (width < 23rem) {
+  .quoteSummary dl > div { flex-wrap: wrap; }
+  .quoteSummary dd { margin-inline-start: auto; }
+}
+
+@media (max-width: 22rem) {
+  .form:has(select[name='topic']),
+  .section:not(.quoteSection) .form { padding-inline: .5rem; }
+
+  .section:not(.quoteSection) .fields select { font-size: .9375rem; }
+}
+
+@container (min-width: 25rem) {
+  .fields {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@container (max-width: 35rem) {
+  .section:not(.quoteSection) .fields label:has(select) { grid-column: 1 / -1; }
+}
+
+@media (min-width: 62rem) {
+  .section {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+  }
+}
